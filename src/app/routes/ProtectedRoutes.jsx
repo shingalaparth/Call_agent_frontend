@@ -59,7 +59,7 @@ const ProtectedRoutes = () => {
     }
 
     // Workspace routes — need both workspace + org on cold load
-    if (pathname.startsWith("/workspace")) {
+    if (pathname.startsWith("/")) {
       const workspace = localStorage.getItem("workspace") || null;
       const currentOrganization = localStorage.getItem("organization") || null;
       if (!workspace || !currentOrganization) {

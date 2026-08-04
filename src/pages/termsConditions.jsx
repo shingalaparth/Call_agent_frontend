@@ -24,7 +24,7 @@ const TermsConditions = () => {
                 These Legal Terms constitute a legally binding agreement made
                 between you, whether personally or on behalf of an entity (
                 <strong>&quot;you&quot;</strong>), and{" "}
-                <strong>Mirai Minds LLP</strong>, concerning your access to and
+                <strong>Ananta AI</strong>, concerning your access to and
                 use of the Services. You agree that by accessing the Services,
                 you have read, understood, and agreed to be bound by all of
                 these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL
@@ -33,7 +33,7 @@ const TermsConditions = () => {
               </p>
 
               <p className="text-sm leading-relaxed mb-4">
-                We are <strong>Mirai Minds LLP</strong> (
+                We are <strong>Ananta AI</strong> (
                 <strong>
                   &quot;Company,&quot; &quot;we,&quot; &quot;us,&quot;
                 </strong>{" "}
@@ -538,7 +538,7 @@ const TermsConditions = () => {
               <h2 className="text-2xl font-bold mb-4">12. GOVERNING LAW</h2>
               <p className="text-sm mb-4">
                 These Legal Terms shall be governed by and defined following the
-                laws of India. Mirai Minds LLP and yourself irrevocably consent
+                laws of India. Ananta AI and yourself irrevocably consent
                 that the courts of India shall have exclusive jurisdiction to
                 resolve any dispute which may arise in connection with these
                 Legal Terms.
@@ -703,7 +703,7 @@ const TermsConditions = () => {
 
               <div className="text-sm mb-4">
                 <p>
-                  <strong>Mirai Minds LLP</strong>
+                  <strong>Ananta AI</strong>
                 </p>
                 <p>
                   Email:{" "}

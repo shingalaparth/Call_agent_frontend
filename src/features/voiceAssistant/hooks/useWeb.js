@@ -1,12 +1,15 @@
 import { useEffect, useState } from "react";
 import { ERROR_MESSAGE } from "@/features/voiceAssistant/utils/constants";
+// NOTE: This `@mirai-minds/voice` package MUST NOT BE REMOVED OR RENAMED. 
+// It is the official SDK library published to the public internet by the original developers 
+// that powers the actual voice calls in the browser widget. If you remove it, calls will break.
 import { Vapi, Custom } from "@mirai-minds/voice";
 import { useCallEvents } from "@/features/voiceAssistant/hooks/useCallEvents";
 import toast from "@/shared/utils/toast";
 import { axiosApi } from "@/shared/utils/axios";
 
 const VAPI_KEY = import.meta.env.VITE_REACT_APP_VAPI_PUBLIC_API_KEY || "";
-const MIRAI_VOICE_URL = import.meta.env.VITE_REACT_APP_MIRAI_VOICE_URL || "";
+const ANANTA_VOICE_URL = import.meta.env.VITE_REACT_APP_ANANTA_VOICE_URL || "";
 
 const useWeb = ({
   data,
@@ -29,7 +32,7 @@ const useWeb = ({
     setLoading(false);
 
     if (data?.backend === "custom") {
-      setCall(new Custom(MIRAI_VOICE_URL, { workspace }));
+      setCall(new Custom(ANANTA_VOICE_URL, { workspace }));
     } else {
       setCall(new Vapi(VAPI_KEY));
     }

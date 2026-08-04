@@ -22,7 +22,7 @@ const CancellationPolicy = () => {
               </h2>
               <p className="text-sm leading-relaxed mb-4">
                 This Cancellation Policy outlines the terms and conditions under which{" "}
-                <strong>Mirai Minds LLP</strong> (<strong>&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot;</strong> or{" "}
+                <strong>Ananta AI</strong> (<strong>&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot;</strong> or{" "}
                 <strong>&quot;our&quot;</strong>) allows cancellation of subscriptions and services for{" "}
                 <strong>Voice Agent</strong> services. By using our Services, you agree to be bound by this Cancellation Policy.
               </p>

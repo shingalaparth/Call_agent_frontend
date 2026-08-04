@@ -34,7 +34,7 @@ const TcModal = ({ isOpen, onClose, onAccept }) => {
       <DialogContent className="!max-w-4xl max-h-[85vh] flex flex-col p-0">
 
         <DialogTitle className="px-6 pt-5 pb-4 border-b border-border text-[15px] font-bold shrink-0">
-          Service Agreement &middot; Mirai Minds LLP
+          Service Agreement &middot; Ananta AI
         </DialogTitle>
 
         {/* Scrollable document */}
@@ -57,7 +57,7 @@ const TcModal = ({ isOpen, onClose, onAccept }) => {
               Service Provider &mdash; First Part
             </p>
             <p>
-              <strong>MIRAI MINDS LLP</strong> (<strong>LLPIN</strong>: ACC-6657), a limited liability
+              <strong>Ananta AI</strong> (<strong>LLPIN</strong>: ACC-6657), a limited liability
               partnership registered in India under the Limited Liability Partnership Act, 2008, having
               its office at 906, Sarthana Business Hub, Sham Nagar, Sarthana Jakat Naka, Nirmal Nagar
               Society, Nana Varachha, Surat, Gujarat 395013, India, (hereinafter referred to as{" "}

@@ -17,7 +17,7 @@ const PrivacyPolicy = () => {
 
             <div className="space-y-4">
               <p className="text-sm leading-relaxed">
-                This Privacy Notice for <strong>Mirai Minds LLP</strong> (
+                This Privacy Notice for <strong>Ananta AI</strong> (
                 <strong>&quot;we,&quot;</strong>{" "}
                 <strong>&quot;us,&quot;</strong> or{" "}
                 <strong>&quot;our&quot;</strong>), describes how and why we
