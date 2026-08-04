@@ -1,0 +1,21 @@
+{
+  "projects": {
+    "prod": "voice-agents-001"
+  },
+  "targets": {
+    "voice-agents-001": {
+      "hosting": {
+        "production": [
+          "voice-agents-prod"
+        ],
+        "staging": [
+          "voice-agents-stag"
+        ],
+        "development": [
+          "voice-agents-dev-0"
+        ]
+      } 
+    }
+  },
+  "etags": {}
+}

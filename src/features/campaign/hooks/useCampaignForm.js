@@ -1,0 +1,16 @@
+export const getDefaultCampaignSettings = () => ({
+  campaignName: "",
+  selectedAssistant: "",
+  slots: [{ startTime: "09:00", endTime: "17:00" }],
+  retryCount: 0,
+  maxConcurrentCalls: 1,
+  maxRescheduledCount: 1,
+  reAttemptPeriod: 300,
+  maximumCallDuration: 120,
+  startDate: null,
+  endDate: null,
+  timezone: "(UTC+5:30) Chennai, Kolkata, Mumbai, New Delhi (IST)",
+  country: "in",
+  countryCode: "+91",
+  allowDuplicateContacts: false,
+});
