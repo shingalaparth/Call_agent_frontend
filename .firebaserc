@@ -1,18 +1,18 @@
 {
   "projects": {
-    "prod": "voice-agents-001"
+    "prod": "ananta-ai-001"
   },
   "targets": {
-    "voice-agents-001": {
+    "ananta-ai-001": {
       "hosting": {
         "production": [
-          "voice-agents-prod"
+          "ananta-ai-prod"
         ],
         "staging": [
-          "voice-agents-stag"
+          "ananta-ai-stag"
         ],
         "development": [
-          "voice-agents-dev-0"
+          "ananta-ai-dev-0"
         ]
       } 
     }

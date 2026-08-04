@@ -2,13 +2,13 @@ version: "3.9"
 
 services:
   frontend:
-    container_name: voice-agents-frontend
+    container_name: ananta-ai-frontend
     build:
       context: .
       dockerfile: Dockerfile
       args:
         VITE_API_BASE_URL: ${VITE_API_BASE_URL:-}
-    image: ananta-ai/voice-agents-frontend:dev
+    image: ananta-ai/frontend:dev
     ports:
       - "8080:80"
     environment:

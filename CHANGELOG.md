@@ -1,4 +1,4 @@
-# @voice-bots/client
+# @ananta-ai/client
 
 ## 2.11.31
 

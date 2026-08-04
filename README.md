@@ -1,4 +1,4 @@
-# Voice Agents Frontend
+# Ananta AI Frontend
 
 ## Release workflow
 
@@ -9,7 +9,7 @@
 3. `.github/workflows/release.yml` opens the `changeset-release/main` PR.
 4. Merge the release PR.
 5. `.github/workflows/release-tag.yml` creates a GitHub Release with tag
-   `voice-agents@vX.Y.Z` (normal release).
+   `ananta-ai@vX.Y.Z` (normal release).
 6. `.github/workflows/build.yaml` runs on the published release and deploys
    to production.
 
@@ -19,7 +19,7 @@
    bumps the patch version.
 3. Merge the `staging-release` PR.
 4. `.github/workflows/release-tag.yml` creates a GitHub prerelease tag
-   `voice-agents@vX.Y.Z-staging`.
+   `ananta-ai@vX.Y.Z-staging`.
 5. `.github/workflows/build.yaml` runs on the prerelease and deploys to staging.
 
 ## Notes
